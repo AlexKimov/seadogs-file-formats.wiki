@@ -13,6 +13,13 @@
 |  4   |  [IDF](https://github.com/AlexKimov/seadogs-file-formats/wiki/IDF-File-Format-Rus)   |      |           |     
 |  5   |  [TF](https://github.com/AlexKimov/seadogs-file-formats/wiki/TF-File-Format-Rus)     | Texture file  |         | 
 
+#### Другие форматы
+| №    |  Формат    |  Название | описание    |    
+| :-- | :--  | :--  | :--  | 
+|  1   |  .a   |  action   | Файл действий, фактически является внутренним скриптом игры. Зашифрован. | 
+
+**...**
+
 ### Век парусников 2
 #### Бинарные форматы
 | №    |  Формат    |  Название | Текущий прогресс    |    
