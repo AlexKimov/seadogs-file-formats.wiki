@@ -58,9 +58,9 @@
 | 3 |  integer |  Высота                          |  |
 | 4 |  integer |  Количество мип карты            |  |
 | 5 |  string  |  Тип DXT сжатия                  | DXT1, DXT3, DXT5 |
-| 6 |  integer |  Формат RGB*                      |  |
+| 6 |  integer |  Формат RGB*                     |  |
 
-    см. документацию на Direct3D, D3DFORMAT
+    * см. документацию на Direct3D, D3DFORMAT
 
 ### 3.2 Пиксельные данные
 
